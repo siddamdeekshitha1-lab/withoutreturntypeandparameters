@@ -37,6 +37,18 @@ namespace withoutreturntypeandparameters
             Console.WriteLine("Sum of two numbers:" + num1 + num2);
         }
     }
+    //==========================Task=================================
+    class task
+    {
+        public void name()
+        {
+            string firstname, secondname,fullname;
+            firstname = "Deekshitha.";
+            secondname = "Janardhan";
+            fullname = firstname + secondname;
+            Console.WriteLine("your full name is:" + fullname);
+        }
+    }
     internal class Program
     {
         static void Main(string[] args)
@@ -48,6 +60,8 @@ namespace withoutreturntypeandparameters
             Calculations cal=new Calculations();
             cal.Addition("Deekshitha.", "Janardhan");
             cal.add(100 , 270);
+            task n=new task();
+            n.name();
         }
 
     }
